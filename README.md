@@ -1,71 +1,100 @@
-<div align="center">
-  <a href="https://github.com/karthikmudunuri/eldoraui">
+# edors — Premium Next-Gen 3D React & Next.js Landing Page Template 🚀
 
+An absolute state-of-the-art, high-converting React & Next.js landing page built for technical marketing, design agencies, and high-growth startups. Leveraging deep space aesthetics, smooth WebGL animations, and seamless glassmorphic layers to convert visitors into customers.
 
- <img src="https://github.com/user-attachments/assets/d00f15e8-cc1a-47a6-b99f-885156a55fc3" alt="Logo" width="60" height="60">
-  </a>
-  <h1 align="center">Eldora UI</h1>
-  <p align="center">
-   open-source animated components built with React, Typescript, Tailwind CSS, and Framer Motion.
-100% open-source, and customizable.
-  </p>
-  <p>
-    
-   <a href="https://www.eldoraui.site/">Visit site</a>
-    ·
-    <a href="https://github.com/karthikmudunuri/eldoraui/issues">Report Bug</a>
-    ·
-    <a href="https://github.com/karthikmudunuri/eldoraui/issues">Request Feature</a>
-  </p>
-</div>
+🔗 **Live Preview**: [https://edors.surge.sh](https://edors.surge.sh)  
+💳 **Purchase Template**: [payments.cashfree.com/forms/edors](https://payments.cashfree.com/forms/edors)
 
-<!-- ABOUT THE TEMPLATE -->
+---
 
-<div align="center">
+## ✨ Features
 
- <img width="1425" alt="Portfolio-template" src="https://github.com/user-attachments/assets/265fa13e-98ed-4c99-bd7f-ce7efe19627f">
+- **Blazing Fast**: Engineered with Next.js App Router and optimized with Bun, achieving near-perfect load times.
+- **Dynamic 3D Canvas**: Engaging, scroll-interactive WebGL particle field hero background.
+- **Glassmorphic Layouts**: Sleek, modern Services and Testimonials components styling.
+- **Preloader System**: Immersive preloading sequence with fluid text transition animations.
+- **Magnetic Nav Physics**: Floating bubble navbar with interactive magnetic cursor snapping.
+- **Clean & Lightweight**: Fully optimized asset streaming from CDN and compressed resources, bringing the entire export bundle size down to just 5.2MB!
+- **SEO Ready**: Out-of-the-box configuration for semantic tags, OpenGraph previews, and custom responsive layouts.
 
- 
-</div>
+---
 
-# Portfolio 
+## 🛠️ Tech Stack
 
-Minimalist developer portfolio using Next.js 14, React, TailwindCSS, Framer motion
+- **Core Framework**: React 18+ & Next.js 14+ (App Router)
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Icons**: React Icons (Si/Bs)
+- **3D Engine**: WebGL Canvas Overlay
 
-# Features
+---
 
-- Built using Next.js 14, React, Typescript, Shadcn/UI, TailwindCSS, Framer Motion, Eldora UI
-- Responsive for different devices
-- Optimized for Next.js and Vercel
+## 🚀 Getting Started Locally
 
-# Getting Started Locally
+Follow these quick steps to launch the project in your local development environment:
 
-1. Clone this repository to your local machine:
+### Prerequisites
 
+Ensure you have [Node.js](https://nodejs.org/) installed. We recommend [Bun](https://bun.sh/) for ultra-fast installs and execution:
+
+```bash
+# Verify installation
+node -v
+bun -v
+```
+
+### Setup Instructions
+
+1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/karthikmudunuri/portfolio-template
+   git clone https://github.com/mr-shade/edors.git
+   cd edors
    ```
 
-2. Move to the cloned directory
-
+2. **Install Dependencies**:
    ```bash
-   cd portfolio-template
+   bun install
+   # or: npm install
    ```
 
-3. Install dependencies:
-
+3. **Start the Development Server**:
    ```bash
-   npm install
+   bun run dev
+   # or: npm run dev
    ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser to see your template running locally!
 
-4. Start the local Server:
+---
 
-   ```bash
-   npm run dev
-   ```
+## 🚢 Production Build & Static Deployment
 
-5. Open the [Sections](https://github.com/karthikmudunuri/portfolio-template/tree/main/app/sections) folder and make changes
+The repository is pre-configured for optimized, lightweight static exports.
 
-# License
+### 1. Compile the Project
+```bash
+bun run build
+# or: npm run build
+```
+This generates a highly optimized static bundle inside the `./out` directory.
 
-Licensed under the [MIT license](https://github.com/karthikmudunuri/portfolio-template/blob/main/LICENSE.md).
+### 2. Run Deploy to Surge
+Deploy your production site live in seconds using:
+```bash
+npx surge ./out your-subdomain.surge.sh
+```
+
+---
+
+## 📁 Project Structure
+
+- `app/page.tsx` — Directs the landing page's narrative flow and handles section imports.
+- `app/layout.tsx` — Controls custom scrollbars, root html wrappers, and global metadata settings.
+- `app/sections/` — Contains highly modular section files (Hero, About, Services, Work, Tools, Testimonials, Contact, Footer).
+- `app/components/` — Holds canvas backgrounds, preloader animations, custom containers, and layout grids.
+- `app/globals.css` — Global styles, gradient definitions, and custom overlay-masks.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License — see the [LICENSE.md](LICENSE.md) file for details.
