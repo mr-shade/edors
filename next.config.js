@@ -5,6 +5,7 @@ const outputDir = process.env.BRANCH === 'dev' ? 'dev' : '.next';
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: "export",
   distDir: outputDir,
   compiler: {
     reactRemoveProperties: isProduction,

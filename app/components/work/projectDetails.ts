@@ -28,9 +28,9 @@ export type ProjectProps = {
 export const projects = [
     {
         id: 0,
-        name: "Eldora UI",
+        name: "Apex SaaS Launch",
         description:
-            "open-source animated components built with React, Typescript, Tailwind CSS, and Framer Motion. 100% open-source, and customizable.",
+            "Successfully launched Apex SaaS with a 10x ROI. Designed high-converting interactive pages using Next.js and Framer Motion, and managed their full-funnel digital marketing strategy.",
         technologies: [SiTypescript, SiReact, SiNextdotjs, SiTailwindcss, SiFramer],
         techNames: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Framer Motion"],
         techLinks: ["https://www.typescriptlang.org/", "https://reactjs.org/", "https://nextjs.org/", "https://tailwindcss.com/", "https://www.framer.com/motion/"],
@@ -41,11 +41,11 @@ export const projects = [
     },
     {
         id: 1,
-        name: "VR MALL",
+        name: "VR Odyssey Commerce",
         description:
-            "Developed an virtual mall by using Three.js and Typescript..",
-        technologies: [SiWebgl,SiTypescript, SiReact],
-        techNames: ["WebGL", "Typescript", "React"],
+            "Designed and marketed an immersive 3D retail experience that increased digital brand engagement by 320%. Built using WebGL, React, and custom interactive components.",
+        technologies: [SiWebgl, SiTypescript, SiReact],
+        techNames: ["WebGL", "TypeScript", "React"],
         techLinks: ["https://get.webgl.org/", "https://www.typescriptlang.org/", "https://reactjs.org/"],
         github: "https://github.com/karthikmudunuri/VRMALL",
         demo: "https://vrmalldemo.netlify.app/",

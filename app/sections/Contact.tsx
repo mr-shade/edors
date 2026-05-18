@@ -33,25 +33,25 @@ const Contact = () => {
                     <div className=" flex w-[350px] max-w-[90%] flex-col items-end text-right text-[14px] font-semibold uppercase text-[#e4ded7] sm:w-[350px] sm:text-[14px] md:w-[310px] md:items-start md:text-left md:text-[16px] lg:w-[420px] lg:text-[16px]">
                         <AnimatedBody
                             text={
-                                "Got a question, proposal, project, or want to work together on something?"
+                                "Got a brand to scale, a project, or want to talk growth strategy? Let's connect."
                             }
                             className={
                                 "-mb-1 inline-block overflow-hidden pt-1 sm:-mb-2 md:-mb-3 lg:-mb-4"
                             }
                         />
                         <Link
-                            href="mailto:karthikmudunuri999@gmail.com?subject=Lets%20work%20together!&amp;body=Hello%2C%20I%20think%20we%20need%20you%20to%20work%20on%2Fcollaborate%20this%20particular%20product...%20Reach%20out%20as%20soon%20as%20you%20can.By%20eldoraui"
+                            href="mailto:hello@edors.co?subject=Let's%20build%20something%20together!&amp;body=Hello%2C%20we'd%20love%20to%20collaborate%20with%20edors%20on%20our%20marketing%20and%20growth%20strategy..."
                             target="_blank"
-                            aria-label="Send me an email"
+                            aria-label="Send us an email"
                             className="mt-1 w-[147px] flex-1 underline underline-offset-2 hover:no-underline sm:mt-2 sm:w-[147px] md:mt-3 md:w-[170px] lg:mt-4"
                         >
-                            <AnimatedBody text={"Send me an email"} className={""} />
+                            <AnimatedBody text={"Send us an email"} className={""} />
                         </Link>
                     </div>
 
                     <div className="flex gap-10 text-[16px] font-bold text-[#e4ded7]  sm:gap-14 sm:text-[24px] md:gap-10 md:text-[16px] lg:gap-20 lg:text-[28px]">
                         <Link
-                            href="https://github.com/karthikmudunuri"
+                            href="https://github.com/edors"
                             target="_blank"
                             aria-label="View GitHub Profile"
                         >
@@ -65,7 +65,7 @@ const Contact = () => {
                             />
                         </Link>
                         <Link
-                            href="https://www.linkedin.com/in/karthikmudunuri/"
+                            href="https://www.linkedin.com/company/edors"
                             target="_blank"
                             aria-label="View linkedin Profile"
                         >
