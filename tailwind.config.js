@@ -11,11 +11,11 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'bg-dark': '#0e1016',
+        'bg-dark': '#080415',
       },
       linearGradients: {
-        'bg-top': ['180deg', '#0e1016 0%', 'transparent 50%'],
-        'bg-bottom': ['0deg', '#0e1016 0%', 'transparent 100%'],
+        'bg-top': ['180deg', '#080415 0%', 'transparent 50%'],
+        'bg-bottom': ['0deg', '#080415 0%', 'transparent 100%'],
       },
     },
   },

@@ -11,10 +11,12 @@ import Color from "./components/overlay/Color";
 import NavBar from "./sections/NavBar";
 import Hero from "./sections/Hero";
 import About from "./sections/About";
+import Services from "./sections/Services";
 import Work from "./sections/Work";
+import Tools from "./sections/Tools.tsx";
+import Testimonials from "./sections/Testimonials";
 import Contact from "./sections/Contact";
 import Footer from "./sections/Footer";
-import Tools from "./sections/Tools.tsx";
 
 export default function Home() {
 
@@ -65,8 +67,10 @@ export default function Home() {
             >
                 <Hero />
                 <About />
+                <Services />
                 <Work />
                 <Tools />
+                <Testimonials />
                 <Contact />
                 <Footer />
             </main>

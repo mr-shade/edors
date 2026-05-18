@@ -81,7 +81,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
     return (
         <html lang="en">
             <body
-                className={`${syne.className} scroll-smooth scrollbar-none scrollbar-track-[#0E1016] scrollbar-thumb-[#212531]`}
+                className={`${syne.className} scroll-smooth scrollbar-none scrollbar-track-[#080415] scrollbar-thumb-[#212531]`}
             >
                 {children}
             </body>
